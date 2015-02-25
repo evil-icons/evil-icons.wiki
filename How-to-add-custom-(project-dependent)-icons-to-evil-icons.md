@@ -18,8 +18,6 @@
 Copy and use this files in your project instead of CDN:
 * ```assets/evil-icons.min.css```
 * ```assets/evil-icons.min.js```
-* ```assets/sprite.svg```
-
 
 ## Forking method
 1. Fork the repo and clone it somewhere
@@ -39,4 +37,3 @@ Copy and use this files in your project instead of CDN:
 Copy and use this files in your project instead of CDN:
 * ```assets/evil-icons.min.css```
 * ```assets/evil-icons.min.js```
-* ```assets/sprite.svg```
