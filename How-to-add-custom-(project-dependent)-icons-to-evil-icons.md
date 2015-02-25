@@ -1,7 +1,7 @@
-# How to add custom (_project dependent_) icons to evil-icons
 1. [Using local folders](#local-folder-method)
 2. [Forking on github](#forking-method)
 
+---
 
 ## Local folder method
 1. Clone the repo into a local folder
